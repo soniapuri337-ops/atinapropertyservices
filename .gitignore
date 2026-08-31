@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.env.local
+*.local
+.DS_Store
+npm-debug.log*
+
+# Internal build brief — kept out of the repository on purpose.
+# It contains a named third party's personal and business circumstances plus
+# internal pitch strategy, and this repository is public. Remove this line
+# only if the repo is made private and the client is happy for it to be there.
+MASTER-PROMPT.md

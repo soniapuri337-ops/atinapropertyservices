@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" width="2400" height="1350" role="img" aria-label="HERO / Hertford terrace, wide placeholder">
+  <rect width="2400" height="1350" fill="#E3E7E3"/>
+  <rect x="60" y="60" width="2280" height="1230" fill="none" stroke="#46534F" stroke-opacity="0.35" stroke-width="2"/>
+  <line x1="60" y1="60" x2="2340" y2="1290" stroke="#46534F" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="2340" y1="60" x2="60" y2="1290" stroke="#46534F" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="60" y="60" width="364" height="60" fill="#3F6F5E"/>
+  <text x="81" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="29" fill="#F6F7F5" letter-spacing="2.32">IMG-01</text>
+  <text x="50%" y="48%" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#17211F">HERO / Hertford terrace, wide</text>
+  <text x="50%" y="55%" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="25" fill="#46534F" letter-spacing="3.0">2400 x 1350</text>
+  <line x1="60" y1="1290" x2="2340" y2="1290" stroke="#B08D57" stroke-width="3"/>
+</svg>

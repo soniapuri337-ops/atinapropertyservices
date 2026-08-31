@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" role="img" aria-label="ATINA Property Services logo placeholder">
+  <rect width="240" height="64" fill="none"/>
+  <rect x="0" y="14" width="36" height="36" fill="#17211F"/>
+  <path d="M8 42 L18 22 L28 42 Z" fill="none" stroke="#B08D57" stroke-width="2.5"/>
+  <text x="48" y="33" font-family="Georgia, serif" font-size="22" fill="#17211F" letter-spacing="3.4">ATINA</text>
+  <text x="49" y="48" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#46534F" letter-spacing="2.6">PROPERTY SERVICES</text>
+</svg>

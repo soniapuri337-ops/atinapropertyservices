@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="AREAS / Hertfordshire coverage map placeholder">
+  <rect width="1200" height="900" fill="#E3E7E3"/>
+  <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#46534F" stroke-opacity="0.35" stroke-width="2"/>
+  <line x1="40" y1="40" x2="1160" y2="860" stroke="#46534F" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="1160" y1="40" x2="40" y2="860" stroke="#46534F" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="40" y="40" width="179" height="39" fill="#3F6F5E"/>
+  <text x="54" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#F6F7F5" letter-spacing="1.52">IMG-19</text>
+  <text x="50%" y="48%" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#17211F">AREAS / Hertfordshire coverage map</text>
+  <text x="50%" y="55%" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#46534F" letter-spacing="2.04">1200 x 900</text>
+  <line x1="40" y1="860" x2="1160" y2="860" stroke="#B08D57" stroke-width="3"/>
+</svg>

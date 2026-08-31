@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1067" width="1600" height="1067" role="img" aria-label="ABOUT / Hertford town street placeholder">
+  <rect width="1600" height="1067" fill="#E3E7E3"/>
+  <rect x="48" y="48" width="1504" height="971" fill="none" stroke="#46534F" stroke-opacity="0.35" stroke-width="2"/>
+  <line x1="48" y1="48" x2="1552" y2="1019" stroke="#46534F" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="1552" y1="48" x2="48" y2="1019" stroke="#46534F" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="48" y="48" width="240" height="48" fill="#3F6F5E"/>
+  <text x="65" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="23" fill="#F6F7F5" letter-spacing="1.84">IMG-14</text>
+  <text x="50%" y="48%" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#17211F">ABOUT / Hertford town street</text>
+  <text x="50%" y="55%" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" fill="#46534F" letter-spacing="2.4">1600 x 1067</text>
+  <line x1="48" y1="1019" x2="1552" y2="1019" stroke="#B08D57" stroke-width="3"/>
+</svg>

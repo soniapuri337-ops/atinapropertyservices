@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-label="SERVICE / block + estate management placeholder">
+  <rect width="1600" height="1200" fill="#E3E7E3"/>
+  <rect x="54" y="54" width="1492" height="1092" fill="none" stroke="#46534F" stroke-opacity="0.35" stroke-width="2"/>
+  <line x1="54" y1="54" x2="1546" y2="1146" stroke="#46534F" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="1546" y1="54" x2="54" y2="1146" stroke="#46534F" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="54" y="54" width="238" height="54" fill="#3F6F5E"/>
+  <text x="73" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" fill="#F6F7F5" letter-spacing="2.08">IMG-05</text>
+  <text x="50%" y="48%" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#17211F">SERVICE / block + estate management</text>
+  <text x="50%" y="55%" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" fill="#46534F" letter-spacing="2.6399999999999997">1600 x 1200</text>
+  <line x1="54" y1="1146" x2="1546" y2="1146" stroke="#B08D57" stroke-width="3"/>
+</svg>
